@@ -1,6 +1,10 @@
 # Tic Tac Toe Game
 
 ## Overview
+
+A small browser game with separate markup, styling, and game-logic files.
+
+## Overview
 This is a simple Tic Tac Toe game implemented using HTML, CSS, and JavaScript. The game allows two players to play against each other, keeps track of scores, and provides a reset functionality.
 
 ## Features
